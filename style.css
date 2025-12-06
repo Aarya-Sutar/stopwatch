@@ -1,0 +1,47 @@
+#container{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    height: 95vh;
+    align-items: center;
+}
+#stopwatch{
+    text-align: center;
+    border: 5px solid black;
+    padding: 30px;
+    border-radius: 50px;
+    background-color: rgb(231, 229, 229);
+}
+#myH1{
+    font-size: 3rem;
+    font-weight: bold;
+
+}
+#time{
+    font-size: 4rem;
+    font-weight: bold;
+    font-family: monospace;
+    color: rgb(80, 79, 79);
+    text-shadow: 2px 2px 2px ;
+}
+.btn{
+    padding: 10px 20px;
+    min-width: 125px;    
+    border-radius: 18px;
+    border: 2px solid black;
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+.start{
+    margin-right: 30px;
+    background-color: rgb(10, 202, 10);
+}
+.reset{
+    margin-left: 30px;
+    background-color: rgb(63, 119, 240);
+}
+.stop{
+    background-color: red;
+}
